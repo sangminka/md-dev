@@ -1,0 +1,132 @@
+# =========================
+# Spring Boot / Gradle
+# =========================
+HELP.md
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# =========================
+# Java
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# =========================
+# Application
+# =========================
+# 로컬 설정 (비밀키 등 포함)
+application-local.properties
+application-local.yml
+application-local.yaml
+*.local.properties
+*.local.yml
+*.local.yaml
+
+# 프로필별 설정 (민감정보 포함 시)
+application-prod.properties
+
+# 환경 변수
+.env
+.env.*
+!.env.example
+
+# H2 DB 파일
+*.db
+*.trace.db
+*.lock.db
+
+# =========================
+# Node.js (프론트엔드 빌드)
+# =========================
+node_modules/
+npm-debug.log*
+
+# =========================
+# 프론트엔드 빌드 산출물
+# =========================
+# Tailwind CSS 빌드 결과 (input.css → tailwind.min.css)
+src/main/resources/static/css/tailwind.min.css
+
+# Vendor JS (node_modules에서 복사)
+src/main/resources/static/js/lucide.min.js
+src/main/resources/static/js/chart.min.js
+
+# =========================
+# IDE
+# =========================
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Cursor ###
+.cursor/
+
+# =========================
+# AI / 도구
+# =========================
+.claude/
+.omc/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Test / Coverage
+# =========================
+test-output/
+*.log
+coverage/
+jacoco/
+*.exec
+*.ec
+
+# =========================
+# Temp / Cache
+# =========================
+*.tmp
+*.temp
+*.swp
+*~
+.cache/
